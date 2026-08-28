@@ -1,0 +1,16 @@
+{
+  "name": "clip8-web",
+  "version": "1.0.0",
+  "description": "Clip8 - Brand clipping campaigns platform",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site - no build required'"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
